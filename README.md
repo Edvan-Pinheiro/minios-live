@@ -1,3 +1,29 @@
+# MiniOS Live (Fork de Contribuicao Open-Source)
+
+<p align="center">
+  <img src="docs/assets/banner_hero_1600x900.png" alt="MiniOS Live 6.0.5 Ultra com desktop Debian 13 Trixie, modulos SquashFS e menu de boot GRUB2" width="100%" />
+</p>
+
+Este repositorio e um **fork de contribuicao open-source** mantido por [Edvan Pinheiro](https://edvan.org) a partir do projeto oficial [minios-linux/minios-live](https://github.com/minios-linux/minios-live) (sistema modular de criacao de imagens ISO live do **MiniOS 6.0.5** baseado em Debian 13 Trixie, Ubuntu e Devuan com pacotes SquashFS `.sb` e gerenciador condicional CondinAPT).
+
+- **Contribuicao direta ao projeto oficial:** [Issue #175](https://github.com/minios-linux/minios-live/issues/175) e [PR #176](https://github.com/minios-linux/minios-live/pull/176) na branch `feat/grub-modern-theme`, trazendo modernizacao visual leve em **9-slice HUD** para o tema **GRUB2** (`linux-live/bootfiles/boot/grub/minios-theme/`, **31 ativos PNG totalizando 3.030 bytes sob licenca GPL-2.0**, inspirados no projeto [GrubUi](https://github.com/Edvan-Pinheiro/GrubUi)).
+- **Melhorias tecnicas da proposta:** correcao de diretivas duplicadas (`item_icon_space`) e selecao coringa `*_*.png` no `theme.txt`, fallback escuro `#050A14`, barra de rolagem dedicada, compatibilidade integral com GRUB 2.12 (BIOS/UEFI) e preservacao dos ganchos de traducao i18n em 9 idiomas.
+- **Portfolio e projeto upstream:** [edvan.org/projetos/minios-live/](https://edvan.org/projetos/minios-live/) · [minios-linux/minios-live](https://github.com/minios-linux/minios-live)
+
+### Capturas Reais do Sistema (ISO MiniOS 6.0.5 em QEMU KVM)
+
+| Boot UEFI GRUB2 | Desktop MiniOS Ultra | Menu de Modulos XFCE | Terminal e Bundles `.sb` |
+| :---: | :---: | :---: | :---: |
+| ![GRUB2 UEFI](docs/prints/01_boot_grub.png) | ![Desktop XFCE MiniOS](docs/prints/02_desktop_xfce.png) | ![Menu Create Module](docs/prints/03_menu_contexto_modulo.png) | ![Terminal live Debian 13](docs/prints/04_terminal_sistema.png) |
+
+<p align="left">
+  <img src="docs/assets/icone_512.png" alt="Icone oficial do MiniOS Live" width="96" />
+</p>
+
+---
+
+## Documentacao Oficial do Projeto Upstream (`minios-linux/minios-live`)
+
 # ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/minios-linux/minios-live/total?style=for-the-badge&logoSize=30&label=%20TOTAL%20DOWNLOADS&labelColor=white&color=orange)
 
 <img width="1280" height="800" alt="MiniOS Standard" src="https://github.com/user-attachments/assets/e1026126-1a33-4a62-9122-f1ac4d23399d" />
